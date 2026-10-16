@@ -36,7 +36,7 @@ psalter: {
                          "<sup>3</sup> And he shall be like a tree planted by the water-side : that will bring forth his fruit in due season.<br>" +
                          "<sup>4</sup> His leaf also shall not wither : and look, whatsoever he doeth, it shall prosper.<br>" +
                          "<sup>5</sup> As for the ungodly, it is not so with them : but they are like the chaff, which the wind scattereth away from the face of the earth.<br>" +
-                         "<sup>6</sup> Therefore the ungodly shall not be able to stand in the judgment : neither the sinners in the congregation of the righteous.<br>" +
+                         "<sup>6</sup> Therefore the ungodly shall not be able to stand in the judgement : neither the sinners in the congregation of the righteous.<br>" +
                          "<sup>7</sup> But the Lord knoweth the way of the righteous : and the way of the ungodly shall perish.</p>" +
 
                          "<p><b>Psalm 2.</b> <i>Quare fremuerunt gentes?</i><br>" +
@@ -60,7 +60,7 @@ psalter: {
                          "<sup>4</sup> I did call upon the Lord with my voice : and he heard me out of his holy hill.<br>" +
                          "<sup>5</sup> I laid me down and slept, and rose up again : for the Lord sustained me.<br>" +
                          "<sup>6</sup> I will not be afraid for ten thousands of the people : that have set themselves against me round about.<br>" +
-                         "<sup>7</sup> Up, Lord, and help me, O my God : for thou smitest all mine enemies upon the cheek-bone; thou hast broken the teeth of the ungodly.<br>" +
+                         "<sup>7</sup> Up, Lord, and help me, O my God : for thou smitest all mine enemies upon the cheekbone; thou hast broken the teeth of the ungodly.<br>" +
                          "<sup>8</sup> Salvation belongeth unto the Lord : and thy blessing is upon thy people.</p>" +
                          
                          "<p><b>Psalm 4.</b> <i>Cum invocarem.</i><br>" +
@@ -108,7 +108,7 @@ psalter: {
                          "<sup>3</sup> O Lord my God, if I have done any such thing : or if there be any wickedness in my hands;<br>" +
                          "<sup>4</sup> If I have rewarded evil unto him that dealt friendly with me : yea, I have delivered him that without any cause is mine enemy;<br>" +
                          "<sup>5</sup> Then let mine enemy persecute my soul, and take me : yea, let him tread my life down upon the earth, and lay mine honour in the dust.<br>" +
-                         "<sup>6</sup> Stand up, O Lord, in thy wrath, and lift up thyself, because of the indignation of mine enemies : arise up for me in the judgment that thou hast commanded.<br>" +
+                         "<sup>6</sup> Stand up, O Lord, in thy wrath, and lift up thyself, because of the indignation of mine enemies : arise up for me in the judgement that thou hast commanded.<br>" +
                          "<sup>7</sup> And so shall the congregation of the people come about thee : for their sakes therefore lift up thyself again.<br>" +
                          "<sup>8</sup> The Lord shall judge the people; give sentence with me, O Lord : according to my righteousness, and according to the innocency that is in me.<br>" +
                          "<sup>9</sup> O let the wickedness of the ungodly come to an end : but guide thou the just.<br>" +
@@ -118,7 +118,7 @@ psalter: {
                          "<sup>13</sup> If a man will not turn, he will whet his sword : he hath bent his bow, and made it ready.<br>" +
                          "<sup>14</sup> He hath prepared for him the instruments of death : he ordaineth his arrows against the persecutors.<br>" +
                          "<sup>15</sup> Behold, he travaileth with mischief : he hath conceived sorrow, and brought forth ungodliness.<br>" +
-                         "<sup>16</sup> He hath graven and digged up a pit : and is fallen himself into the destruction that he made for other.<br>" +
+                         "<sup>16</sup> He hath graven and digged up a pit : and is fallen on himself into the destruction that he made for other.<br>" +
                          "<sup>17</sup> For his travail shall come upon his own head : and his wickedness shall fall on his own pate.<br>" +
                          "<sup>18</sup> I will give thanks unto the Lord, according to his righteousness : and I will praise the Name of the Lord most High.</p>" +
                          
@@ -142,8 +142,8 @@ psalter: {
                          "<sup>4</sup> For thou hast maintained my right and my cause : thou art set in the throne that judgest right.<br>" +
                          "<sup>5</sup> Thou hast rebuked the heathen, and destroyed the ungodly : thou hast put out their name for ever and ever.<br>" +
                          "<sup>6</sup> O thou enemy, destructions are come to a perpetual end : even as the cities which thou hast destroyed; their memorial is perished with them.<br>" +
-                         "<sup>7</sup> But the Lord shall endure for ever : he hath also prepared his seat for judgment.<br>" +
-                         "<sup>8</sup> For he shall judge the world in righteousness : and minister true judgment unto the people.<br>" +
+                         "<sup>7</sup> But the Lord shall endure for ever : he hath also prepared his seat for judgement.<br>" +
+                         "<sup>8</sup> For he shall judge the world in righteousness : and minister true judgement unto the people.<br>" +
                          "<sup>9</sup> The Lord also will be a defence for the oppressed : even a refuge in due time of trouble.<br>" +
                          "<sup>10</sup> And they that know thy Name will put their trust in thee : for thou, Lord, hast never failed them that seek thee.<br>" +
                          "<sup>11</sup> O praise the Lord which dwelleth in Sion : shew the people of his doings.<br>" +
@@ -151,7 +151,7 @@ psalter: {
                          "<sup>13</sup> Have mercy upon me, O Lord; consider the trouble which I suffer of them that hate me : thou that liftest me up from the gates of death.<br>" +
                          "<sup>14</sup> That I may shew all thy praises within the ports of the daughter of Sion : I will rejoice in thy salvation.<br>" +
                          "<sup>15</sup> The heathen are sunk down in the pit that they made : in the same net which they hid privily, is their foot taken.<br>" +
-                         "<sup>16</sup> The Lord is known to execute judgment : the ungodly is trapped in the work of his own hands.<br>" +
+                         "<sup>16</sup> The Lord is known to execute judgement : the ungodly is trapped in the work of his own hands.<br>" +
                          "<sup>17</sup> The wicked shall be turned into hell : and all the people that forget God.<br>" +
                          "<sup>18</sup> For the poor shall not alway be forgotten : the patient abiding of the meek shall not perish for ever.<br>" +
                          "<sup>19</sup> Up, Lord, and let not man have the upper hand : let the heathen be judged in thy sight.<br>" +
@@ -162,7 +162,7 @@ psalter: {
                          "<sup>2</sup> The ungodly for his own lust doth persecute the poor : let them be taken in the crafty wiliness that they have imagined.<br>" +
                          "<sup>3</sup> For the ungodly hath made boast of his own heart's desire : and speaketh good of the covetous, whom God abhorreth.<br>" +
                          "<sup>4</sup> The ungodly is so proud, that he careth not for God : neither is God in all his thoughts.<br>" +
-                         "<sup>5</sup> His ways are alway grievous : thy judgments are far above out of his sight, and therefore defieth he all his enemies.<br>" +
+                         "<sup>5</sup> His ways are alway grievous : thy judgements are far above out of his sight, and therefore defieth he all his enemies.<br>" +
                          "<sup>6</sup> For he hath said in his heart, Tush, I shall never be cast down : there shall no harm happen unto me.<br>" +
                          "<sup>7</sup> His mouth is full of cursing, deceit, and fraud : under his tongue is ungodliness and vanity.<br>" +
                          "<sup>8</sup> He sitteth lurking in the thievish corners of the streets : and privily in his lurking dens doth he murder the innocent; his eyes are set against the poor.<br>" +
@@ -173,7 +173,7 @@ psalter: {
                          "<sup>13</sup> Arise, O Lord God, and lift up thine hand : forget not the poor.<br>" +
                          "<sup>14</sup> Wherefore should the wicked blaspheme God : while he doth say in his heart, Tush, thou God carest not for it.<br>" +
                          "<sup>15</sup> Surely thou hast seen it : for thou beholdest ungodliness and wrong.<br>" +
-                         "<sup>16</sup> That thou mayest take the matter into thine hand : the poor committeth himself unto thee; for thou art the helper of the friendless.<br>" +
+                         "<sup>16</sup> That thou mayest take the matter into thy hand : the poor committeth himself unto thee; for thou art the helper of the friendless.<br>" +
                          "<sup>17</sup> Break thou the power of the ungodly and malicious : take away his ungodliness, and thou shalt find none.<br>" +
                          "<sup>18</sup> The Lord is King for ever and ever : and the heathen are perished out of the land.<br>" +
                          "<sup>19</sup> Lord, thou hast heard the desire of the poor : thou preparest their heart, and thine ear hearkeneth thereto;<br>" +
@@ -195,7 +195,7 @@ psalter: {
                          "<sup>2</sup> They talk of vanity every one with his neighbour : they do but flatter with their lips, and dissemble in their double heart.<br>" +
                          "<sup>3</sup> The Lord shall root out all deceitful lips : and the tongue that speaketh proud things;<br>" +
                          "<sup>4</sup> Which have said, With our tongue will we prevail : we are they that ought to speak, who is lord over us?<br>" +
-                         "<sup>5</sup> Now for the comfortless troubles' sake of the needy : and because of the deep sighing of the poor,<br>" +
+                         "<sup>5</sup> Now for the comfortless trouble's sake of the needy : and because of the deep sighing of the poor,<br>" +
                          "<sup>6</sup> I will up, saith the Lord : and will help every one from him that swelleth against him, and will set him at rest.<br>" +
                          "<sup>7</sup> The words of the Lord are pure words : even as the silver, which from the earth is tried, and purified seven times in the fire.<br>" +
                          "<sup>8</sup> Thou shalt keep them, O Lord : thou shalt preserve him from this generation for ever.<br>" +
@@ -276,12 +276,12 @@ psalter: {
                          "<sup>7</sup> The earth trembled and quaked : the very foundations also of the hills shook, and were removed, because he was wroth.<br>" +
                          "<sup>8</sup> There went a smoke out in his presence : and a consuming fire out of his mouth, so that coals were kindled at it.<br>" +
                          "<sup>9</sup> He bowed the heavens also, and came down : and it was dark under his feet.<br>" +
-                         "<sup>10</sup> He rode upon the cherubims, and did fly : he came flying upon the wings of the wind.<br>" +
+                         "<sup>10</sup> He rode upon the cherubins, and did fly : he came flying upon the wings of the wind.<br>" +
                          "<sup>11</sup> He made darkness his secret place : his pavilion round about him with dark water, and thick clouds to cover him.<br>" +
                          "<sup>12</sup> At the brightness of his presence his clouds removed : hail-stones, and coals of fire.<br>" +
                          "<sup>13</sup> The Lord also thundered out of heaven, and the Highest gave his thunder : hail-stones, and coals of fire.<br>" +
                          "<sup>14</sup> He sent out his arrows, and scattered them : he cast forth lightnings, and destroyed them.<br>" +
-                         "<sup>15</sup> The springs of waters were seen, and the foundations of the round world were discovered, at thy chiding, O Lord : at the blasting of the breath of thy displeasure.<br>" +
+                         "<sup>15</sup> The springs of water were seen, and the foundations of the round world were discovered, at thy chiding, O Lord : at the blasting of the breath of thy displeasure.<br>" +
                          "<sup>16</sup> He shall send down from on high to fetch me : and shall take me out of many waters.<br>" +
                          "<sup>17</sup> He shall deliver me from my strongest enemy, and from them which hate me : for they are too mighty for me.<br>" +
                          "<sup>18</sup> They prevented me in the day of my trouble : but the Lord was my upholder.<br>" +
@@ -313,7 +313,7 @@ psalter: {
                          "<sup>44</sup> A people whom I have not known : shall serve me.<br>" +
                          "<sup>45</sup> As soon as they hear of me, they shall obey me : but the strange children shall dissemble with me.<br>" +
                          "<sup>46</sup> The strange children shall fail : and be afraid out of their prisons.<br>" +
-                         "<sup>47</sup> The Lord liveth, and blessed be my strong helper : and praised be the God of my salvation.<br>" +
+                         "<sup>47</sup> The Lord liveth, and blessed be my strong helper : and praised be the Lord of my salvation;<br>" +
                          "<sup>48</sup> Even the God that seeth that I be avenged : and subdueth the people unto me.<br>" +
                          "<sup>49</sup> It is he that delivereth me from my cruel enemies, and setteth me up above mine adversaries : thou shalt rid me from the wicked man.<br>" +
                          "<sup>50</sup> For this cause will I give thanks unto thee, O Lord, among the Gentiles : and sing praises unto thy Name.<br>" +
@@ -322,7 +322,7 @@ psalter: {
             day4: {
                 morning: "<h3>The Psalms</h3>" +
                          "<p><b>Psalm 19.</b> <i>Caeli enarrant.</i><br>" +
-                         "The heavens declare the glory of God : and the firmament sheweth his handy-work.<br>" +
+                         "The heavens declare the glory of God : and the firmament sheweth his handywork.<br>" +
                          "<sup>2</sup> One day telleth another : and one night certifieth another.<br>" +
                          "<sup>3</sup> There is neither speech nor language : but their voices are heard among them.<br>" +
                          "<sup>4</sup> Their sound is gone out into all lands : and their words into the ends of the world.<br>" +
@@ -330,7 +330,7 @@ psalter: {
                          "<sup>6</sup> It goeth forth from the uttermost part of the heaven, and runneth about unto the end of it again : and there is nothing hid from the heat thereof.<br>" +
                          "<sup>7</sup> The law of the Lord is an undefiled law, converting the soul : the testimony of the Lord is sure, and giveth wisdom unto the simple.<br>" +
                          "<sup>8</sup> The statutes of the Lord are right, and rejoice the heart : the commandment of the Lord is pure, and giveth light unto the eyes.<br>" +
-                         "<sup>9</sup> The fear of the Lord is clean, and endureth for ever : the judgments of the Lord are true, and righteous altogether.<br>" +
+                         "<sup>9</sup> The fear of the Lord is clean, and endureth for ever : the judgements of the Lord are true, and righteous altogether.<br>" +
                          "<sup>10</sup> More to be desired are they than gold, yea, than much fine gold : sweeter also than honey, and the honey-comb.<br>" +
                          "<sup>11</sup> Moreover, by them is thy servant taught : and in keeping of them there is great reward.<br>" +
                          "<sup>12</sup> Who can tell how oft he offendeth : O cleanse thou me from my secret faults.<br>" +
@@ -357,12 +357,12 @@ psalter: {
                          "<sup>5</sup> His honour is great in thy salvation : glory and great worship shalt thou lay upon him.<br>" +
                          "<sup>6</sup> For thou shalt give him everlasting felicity : and make him glad with the joy of thy countenance.<br>" +
                          "<sup>7</sup> And why? because the King putteth his trust in the Lord : and in the mercy of the most Highest he shall not miscarry.<br>" +
-                         "<sup>8</sup> All thine enemies shall feel thy hand : thy right hand shall find out them that hate thee.<br>" +
+                         "<sup>8</sup> All thine enemies shall feel thine hand : thy right hand shall find out them that hate thee.<br>" +
                          "<sup>9</sup> Thou shalt make them like a fiery oven in time of thy wrath : the Lord shall destroy them in his displeasure, and the fire shall consume them.<br>" +
                          "<sup>10</sup> Their fruit shalt thou root out of the earth : and their seed from among the children of men.<br>" +
                          "<sup>11</sup> For they intended mischief against thee : and imagined such a device as they are not able to perform.<br>" +
                          "<sup>12</sup> Therefore shalt thou put them to flight : and the strings of thy bow shalt thou make ready against the face of them.<br>" +
-                         "<sup>13</sup> Be thou exalted, Lord, in thine own strength : so will we sing, and praise thy power.</p>",
+                         "<sup>13</sup> Be thou exalted, Lord, in thine own strength : so we will sing, and praise thy power.</p>",
                 
                 evening: "<h3>The Psalms</h3>" +
                          "<p><b>Psalm 22.</b> <i>Deus, Deus meus.</i><br>" +
@@ -371,7 +371,7 @@ psalter: {
                          "<sup>3</sup> And thou continuest holy : O thou worship of Israel.<br>" +
                          "<sup>4</sup> Our fathers hoped in thee : they trusted in thee, and thou didst deliver them.<br>" +
                          "<sup>5</sup> They called upon thee, and were holpen : they put their trust in thee, and were not confounded.<br>" +
-                         "<sup>6</sup> But as for me, I am a worm, and no man : a very scorn of men, and the out-cast of the people.<br>" +
+                         "<sup>6</sup> But as for me, I am a worm, and no man : a very scorn of men, and the outcast of the people.<br>" +
                          "<sup>7</sup> All they that see me laugh me to scorn : they shoot out their lips, and shake their heads, saying,<br>" +
                          "<sup>8</sup> He trusted in God, that he would deliver him : let him deliver him, if he will have him.<br>" +
                          "<sup>9</sup> But thou art he that took me out of my mother's womb : thou wast my hope, when I hanged yet upon my mother's breasts.<br>" +
@@ -429,7 +429,7 @@ psalter: {
                          "<sup>5</sup> Call to remembrance, O Lord, thy tender mercies : and thy loving-kindnesses, which have been ever of old.<br>" +
                          "<sup>6</sup> O remember not the sins and offences of my youth : but according to thy mercy think thou upon me, O Lord, for thy goodness.<br>" +
                          "<sup>7</sup> Gracious and righteous is the Lord : therefore will he teach sinners in the way.<br>" +
-                         "<sup>8</sup> Them that are meek shall he guide in judgment : and such as are gentle, them shall he learn his way.<br>" +
+                         "<sup>8</sup> Them that are meek shall he guide in judgement : and such as are gentle, them shall he learn his way.<br>" +
                          "<sup>9</sup> All the paths of the Lord are mercy and truth : unto such as keep his covenant, and his testimonies.<br>" +
                          "<sup>10</sup> For thy Name's sake, O Lord : be merciful unto my sin, for it is great.<br>" +
                          "<sup>11</sup> What man is he, that feareth the Lord : him shall he teach in the way that he shall choose.<br>" +
@@ -567,7 +567,7 @@ psalter: {
                          "<sup>2</sup> Praise the Lord with harp : sing praises unto him with the lute, and instrument of ten strings.<br>" +
                          "<sup>3</sup> Sing unto the Lord a new song : sing praises lustily unto him with a good courage.<br>" +
                          "<sup>4</sup> For the word of the Lord is true : and all his works are faithful.<br>" +
-                         "<sup>5</sup> He loveth righteousness and judgment : the earth is full of the goodness of the Lord.<br>" +
+                         "<sup>5</sup> He loveth righteousness and judgement : the earth is full of the goodness of the Lord.<br>" +
                          "<sup>6</sup> By the word of the Lord were the heavens made : and all the hosts of them by the breath of his mouth.<br>" +
                          "<sup>7</sup> He gathereth the waters of the sea together, as it were upon an heap : and layeth up the deep, as in a treasure-house.<br>" +
                          "<sup>8</sup> Let all the earth fear the Lord : stand in awe of him, all ye that dwell in the world.<br>" +
@@ -647,7 +647,7 @@ psalter: {
                          "<sup>3</sup> The words of his mouth are unrighteous, and full of deceit : he hath left off to behave himself wisely, and to do good.<br>" +
                          "<sup>4</sup> He imagineth mischief upon his bed, and hath set himself in no good way : neither doth he abhor any thing that is evil.<br>" +
                          "<sup>5</sup> Thy mercy, O Lord, reacheth unto the heavens : and thy faithfulness unto the clouds.<br>" +
-                         "<sup>6</sup> Thy righteousness standeth like the strong mountains : thy judgments are like the great deep.<br>" +
+                         "<sup>6</sup> Thy righteousness standeth like the strong mountains : thy judgements are like the great deep.<br>" +
                          "<sup>7</sup> Thou, Lord, shalt save both man and beast; How excellent is thy mercy, O God : and the children of men shall put their trust under the shadow of thy wings.<br>" +
                          "<sup>8</sup> They shall be satisfied with the plenteousness of thy house : and thou shalt give them drink of thy pleasures, as out of the river.<br>" +
                          "<sup>9</sup> For with thee is the well of life : and in thy light shall we see light.<br>" +
@@ -687,7 +687,7 @@ psalter: {
                          "<sup>28</sup> For the Lord loveth the thing that is right : he forsaketh not his that be godly, but they are preserved for ever.<br>" +
                          "<sup>29</sup> The unrighteous shall be punished : as for the seed of the ungodly, it shall be rooted out.<br>" +
                          "<sup>30</sup> The righteous shall inherit the land : and dwell therein for ever.<br>" +
-                         "<sup>31</sup> The mouth of the righteous is exercised in wisdom : and his tongue will be talking of judgment.<br>" +
+                         "<sup>31</sup> The mouth of the righteous is exercised in wisdom : and his tongue will be talking of judgement.<br>" +
                          "<sup>32</sup> The law of his God is in his heart : and his goings shall not slide.<br>" +
                          "<sup>33</sup> The ungodly seeth the righteous : and seeketh occasion to slay him.<br>" +
                          "<sup>34</sup> The Lord will not leave him in his hand : nor condemn him when he is judged.<br>" +
@@ -890,7 +890,7 @@ psalter: {
                          "<sup>7</sup> Like as we have heard, so have we seen in the city of the Lord of hosts, in the city of our God : God upholdeth the same for ever.<br>" +
                          "<sup>8</sup> We wait for thy loving-kindness, O God : in the midst of thy temple.<br>" +
                          "<sup>9</sup> O God, according to thy Name, so is thy praise unto the world's end : thy right hand is full of righteousness.<br>" +
-                         "<sup>10</sup> Let the mount Sion rejoice, and the daughter of Judah be glad : because of thy judgments.<br>" +
+                         "<sup>10</sup> Let the mount Sion rejoice, and the daughters of Judah be glad : because of thy judgements.<br>" +
                          "<sup>11</sup> Walk about Sion, and go round about her : and tell the towers thereof.<br>" +
                          "<sup>12</sup> Mark well her bulwarks, set up her houses : that ye may tell them that come after.<br>" +
                          "<sup>13</sup> For this God is our God for ever and ever : he shall be our guide unto death.</p>" +
@@ -968,7 +968,7 @@ psalter: {
                          "<p><b>Psalm 52.</b> <i>Quid gloriaris?</i><br>" +
                          "Why boastest thou thyself, thou tyrant : that thou canst do mischief;<br>" +
                          "<sup>2</sup> Whereas the goodness of God : endureth yet daily?<br>" +
-                         "<sup>3</sup> Thy tongue imagineth wickedness : and with lies thou cuttest like a sharp razor.<br>" +
+                         "<sup>3</sup> Thy tongue imagineth wickedness : and with lies thou cuttest like a sharp rasor.<br>" +
                          "<sup>4</sup> Thou hast loved unrighteousness more than goodness : and to talk of lies more than righteousness.<br>" +
                          "<sup>5</sup> Thou hast loved to speak all words that may do hurt : O thou false tongue.<br>" +
                          "<sup>6</sup> Therefore shall God destroy thee for ever : he shall take thee, and pluck thee out of thy dwelling, and root thee out of the land of the living.<br>" +
@@ -985,7 +985,7 @@ psalter: {
                          "<sup>4</sup> But they are all gone out of the way, they are altogether become abominable : there is also none that doeth good, no not one.<br>" +
                          "<sup>5</sup> Are not they without understanding that work wickedness : eating up my people as if they would eat bread? they have not called upon God.<br>" +
                          "<sup>6</sup> They were afraid where no fear was : for God hath broken the bones of him that besieged thee; thou hast put them to confusion, because God hath despised them.<br>" +
-                         "<sup>7</sup> Oh, that the salvation were given unto Israel out of Sion : Oh, that the Lord would deliver his people out of captivity!<br>" +
+                         "<sup>7</sup> O that the salvation were given unto Israel out of Sion : O that the Lord would deliver his people out of captivity!<br>" +
                          "<sup>8</sup> Then should Jacob rejoice : and Israel should be right glad.</p>" +
 
                          "<p><b>Psalm 54.</b> <i>Deus, in nomine.</i><br>" +
@@ -1015,8 +1015,8 @@ psalter: {
                          "<sup>15</sup> We took sweet counsel together : and walked in the house of God as friends.<br>" +
                          "<sup>16</sup> Let death come hastily upon them, and let them go down quick into hell : for wickedness is in their dwellings, and among them.<br>" +
                          "<sup>17</sup> As for me, I will call upon God : and the Lord shall save me.<br>" +
-                         "<sup>18</sup> In the evening, and morning, and at noon-day will I pray, and that instantly : and he shall hear my voice.<br>" +
-                         "<sup>19</sup> He hath delivered my soul in peace from the battle that was against me : for there were many with me.<br>" +
+                         "<sup>18</sup> In the evening, and morning, and at noonday will I pray, and that instantly : and he shall hear my voice.<br>" +
+                         "<sup>19</sup> It is he that hath delivered my soul in peace from the battle that was against me : for there were many with me.<br>" +
                          "<sup>20</sup> Yea, even God, that endureth for ever, shall hear me, and bring them down : for they will not turn, nor fear God.<br>" +
                          "<sup>21</sup> He laid his hands upon such as be at peace with him : and he brake his covenant.<br>" +
                          "<sup>22</sup> The words of his mouth were softer than butter, having war in his heart : his words were smoother than oil, and yet be they very swords.<br>" +
@@ -1036,7 +1036,7 @@ psalter: {
                          "<sup>7</sup> Shall they escape for their wickedness : thou, O God, in thy displeasure shalt cast them down.<br>" +
                          "<sup>8</sup> Thou tellest my flittings; put my tears into thy bottle : are not these things noted in thy book?<br>" +
                          "<sup>9</sup> Whensoever I call upon thee, then shall mine enemies be put to flight : this I know; for God is on my side.<br>" +
-                         "<sup>10</sup> In God's word will I rejoice : in the Lord's word will I comfort me.<br>" +
+                         "<sup>10</sup> In God's word I will rejoice : in the Lord's word will I comfort me.<br>" +
                          "<sup>11</sup> Yea, in God have I put my trust : I will not be afraid what man can do unto me.<br>" +
                          "<sup>12</sup> Unto thee, O God, will I pay my vows : unto thee will I give thanks.<br>" +
                          "<sup>13</sup> For thou hast delivered my soul from death, and my feet from falling : that I may walk before God in the light of the living.</p>" +
@@ -1084,7 +1084,7 @@ psalter: {
                          "<sup>13</sup> Consume them in thy wrath, consume them, that they may perish : and know that it is God that ruleth in Jacob, and unto the ends of the world.<br>" +
                          "<sup>14</sup> And in the evening they will return : grin like a dog, and will go about the city.<br>" +
                          "<sup>15</sup> They will run here and there for meat : and grudge if they be not satisfied.<br>" +
-                         "<sup>16</sup> But I will sing of thy power, and will praise thy mercy betimes in the morning : for thou hast been my defence and refuge in the day of my trouble.<br>" +
+                         "<sup>16</sup> As for me, I will sing of thy power, and will praise thy mercy betimes in the morning : for thou hast been my defence and refuge in the day of my trouble.<br>" +
                          "<sup>17</sup> Unto thee, O my strength, will I sing : for thou, O God, art my refuge, and my merciful God.</p>" +
 
                          "<p><b>Psalm 60.</b> <i>Deus, repulisti nos.</i><br>" +
@@ -1109,7 +1109,7 @@ psalter: {
                          "<sup>5</sup> For thou, O Lord, hast heard my desires : and hast given an heritage unto those that fear thy Name.<br>" +
                          "<sup>6</sup> Thou shalt grant the King a long life : that his years may endure throughout all generations.<br>" +
                          "<sup>7</sup> He shall dwell before God for ever : O prepare thy loving mercy and faithfulness, that they may preserve him.<br>" +
-                         "<sup>8</sup> So will I alway sing praise unto thy Name : that I may daily perform my vows.</p>"
+                         "<sup>8</sup> So will I always sing praise unto thy Name : that I may daily perform my vows.</p>"
             },day12: {
                 morning: "<h3>The Psalms</h3>" +
                          "<p><b>Psalm 62.</b> <i>Nonne Deo?</i><br>" +
@@ -1137,7 +1137,7 @@ psalter: {
                          "<sup>8</sup> Because thou hast been my helper : therefore under the shadow of thy wings will I rejoice.<br>" +
                          "<sup>9</sup> My soul hangeth upon thee : thy right hand hath upholden me.<br>" +
                          "<sup>10</sup> These also that seek the hurt of my soul : they shall go under the earth.<br>" +
-                         "<sup>11</sup> They shall fall upon the edge of the sword : that they may be a portion for foxes.<br>" +
+                         "<sup>11</sup> Let them fall upon the edge of the sword : that they may be a portion for foxes.<br>" +
                          "<sup>12</sup> But the King shall rejoice in God; all they also that swear by him shall be commended : for the mouth of them that speak lies shall be stopped.</p>" +
 
                          "<p><b>Psalm 64.</b> <i>Exaudi, Deus.</i><br>" +
@@ -1244,7 +1244,7 @@ psalter: {
                          "<sup>3</sup> I am weary of crying; my throat is dry : my sight faileth me for waiting so long upon my God.<br>" +
                          "<sup>4</sup> They that hate me without a cause are more than the hairs of my head : they that are mine enemies, and would destroy me guiltless, are mighty.<br>" +
                          "<sup>5</sup> I paid them the things that I never took : God, thou knowest my simpleness, and my faults are not hid from thee.<br>" +
-                         "<sup>6</sup> O Lord God of hosts, let not them that trust in thee be put to confusion because of me : let not those that seek thee be confounded through me, O Lord God of Israel.<br>" +
+                         "<sup>6</sup> Let not them that trust in thee, O Lord God of hosts, be ashamed for my cause : let not those that seek thee be confounded through me, O Lord God of Israel.<br>" +
                          "<sup>7</sup> And why? for thy sake have I suffered reproof : shame hath covered my face.<br>" +
                          "<sup>8</sup> I am become a stranger unto my brethren : even an alien unto my mother's children.<br>" +
                          "<sup>9</sup> For the zeal of thine house hath even eaten me : and the rebukes of them that rebuked thee are fallen upon me.<br>" +
@@ -1259,7 +1259,7 @@ psalter: {
                          "<sup>18</sup> And hide not thy face from thy servant, for I am in trouble : O haste thee, and hear me.<br>" +
                          "<sup>19</sup> Draw nigh unto my soul, and save it : O deliver me, because of mine enemies.<br>" +
                          "<sup>20</sup> Thou hast known my reproof, my shame, and my dishonour : mine adversaries are all in thy sight.<br>" +
-                         "<sup>21</sup> Reproof hath broken my heart; I am full of heaviness : I looked for some to have pity on me, but there was no man, neither found I any to comfort me.<br>" +
+                         "<sup>21</sup> Thy rebuke hath broken my heart; I am full of heaviness : I looked for some to have pity on me, but there was no man, neither found I any to comfort me.<br>" +
                          "<sup>22</sup> They gave me gall to eat : and when I was thirsty they gave me vinegar to drink.<br>" +
                          "<sup>23</sup> Let their table be made a snare to take themselves withal : and let the things that should have been for their wealth be unto them an occasion of falling.<br>" +
                          "<sup>24</sup> Let their eyes be blinded, that they see not : and ever bow thou down their backs.<br>" +
@@ -1312,7 +1312,7 @@ psalter: {
                          "<sup>22</sup> My tongue also shall talk of thy righteousness all the day long : for they are confounded and brought unto shame that seek to do me evil.</p>" +
 
                          "<p><b>Psalm 72.</b> <i>Deus, judicium.</i><br>" +
-                         "Give the King thy judgments, O God : and thy righteousness unto the King's son.<br>" +
+                         "Give the King thy judgements, O God : and thy righteousness unto the King's son.<br>" +
                          "<sup>2</sup> Then shall he judge thy people according unto right : and defend the poor.<br>" +
                          "<sup>3</sup> The mountains also shall bring peace : and the little hills righteousness unto the people.<br>" +
                          "<sup>4</sup> He shall keep the simple folk by their right : defend the children of the poor, and punish the wrong doer.<br>" +
@@ -1351,7 +1351,7 @@ psalter: {
                          "<sup>15</sup> Then thought I to understand this : but it was too hard for me,<br>" +
                          "<sup>16</sup> Until I went into the sanctuary of God : then understood I the end of these men;<br>" +
                          "<sup>17</sup> Namely, how thou dost set them in slippery places : and castest them down, and destroyest them.<br>" +
-                         "<sup>18</sup> Oh, how suddenly do they consume : perish, and come to a fearful end!<br>" +
+                         "<sup>18</sup> O how suddenly do they consume : perish, and come to a fearful end!<br>" +
                          "<sup>19</sup> Yea, even like as a dream when one awaketh : so shalt thou make their image to vanish out of the city.<br>" +
                          "<sup>20</sup> Thus my heart was grieved : and it went even through my reins.<br>" +
                          "<sup>21</sup> So foolish was I, and ignorant : even as it were a beast before thee.<br>" +
@@ -1411,8 +1411,8 @@ psalter: {
                          "<sup>5</sup> The proud are robbed, they have slept their sleep : and all the men whose hands were mighty have found nothing.<br>" +
                          "<sup>6</sup> At thy rebuke, O God of Jacob : both the chariot and horse are fallen.<br>" +
                          "<sup>7</sup> Thou, even thou art to be feared : and who may stand in thy sight when thou art angry?<br>" +
-                         "<sup>8</sup> Thou didst cause thy judgment to be heard from heaven : the earth trembled, and was still,<br>" +
-                         "<sup>9</sup> When God arose to judgment : and to help all the meek upon earth.<br>" +
+                         "<sup>8</sup> Thou didst cause thy judgement to be heard from heaven : the earth trembled, and was still;<br>" +
+                         "<sup>9</sup> When God arose to judgement : and to help all the meek upon earth.<br>" +
                          "<sup>10</sup> The fierceness of man shall turn to thy praise : and the fierceness of them shalt thou refrain.<br>" +
                          "<sup>11</sup> Promise unto the Lord your God, and keep it, all ye that are round about him : bring presents unto him that ought to be feared.<br>" +
                          "<sup>12</sup> He shall refrain the spirit of princes : and is wonderful among the kings of the earth.</p>" +
@@ -1461,7 +1461,7 @@ psalter: {
                          "<sup>18</sup> Yet for all this they sinned more against him : and provoked the most Highest in the wilderness.<br>" +
                          "<sup>19</sup> They tempted God in their hearts : and required meat for their lust.<br>" +
                          "<sup>20</sup> They spake against God also, saying : Shall God prepare a table in the wilderness?<br>" +
-                         "<sup>21</sup> He smote the stony rock indeed, that the water gushed out, and the streams flowed withal : but can he give bread also, or provide flesh for his people?<br>" +
+                         "<sup>21</sup> He smote the stony rock indeed, that the waters gushed out, and the streams flowed withal : but can he give bread also, or provide flesh for his people?<br>" +
                          "<sup>22</sup> When the Lord heard this, he was wroth : so the fire was kindled in Jacob, and there came up heavy displeasure against Israel;<br>" +
                          "<sup>23</sup> Because they believed not in God : and put not their trust in his help.<br>" +
                          "<sup>24</sup> So he commanded the clouds above : and opened the doors of heaven.<br>" +
@@ -1474,7 +1474,7 @@ psalter: {
                          "<sup>31</sup> But while the meat was yet in their mouths, the heavy wrath of God came upon them, and slew the wealthiest of them : yea, and smote down the chosen men that were in Israel.<br>" +
                          "<sup>32</sup> But for all this they sinned yet more : and believed not his wondrous works.<br>" +
                          "<sup>33</sup> Therefore their days did he consume in vanity : and their years in trouble.<br>" +
-                         "<sup>34</sup> When he slew them, they sought him : and turned them early, and enquired after God.<br>" +
+                         "<sup>34</sup> When he slew them, they sought him : and turned them early, and inquired after God.<br>" +
                          "<sup>35</sup> And they remembered that God was their strength : and that the high God was their redeemer.<br>" +
                          "<sup>36</sup> Nevertheless, they did but flatter him with their mouth : and dissembled with him in their tongue.<br>" +
                          "<sup>37</sup> For their heart was not whole with him : neither continued they stedfast in his covenant.<br>" +
@@ -1489,7 +1489,7 @@ psalter: {
                          "<sup>46</sup> He sent lice among them, and devoured them up : and frogs to destroy them.<br>" +
                          "<sup>47</sup> He gave their fruit unto the caterpillar : and their labour unto the grasshopper.<br>" +
                          "<sup>48</sup> He destroyed their vines with hail-stones : and their mulberry-trees with the frost.<br>" +
-                         "<sup>49</sup> He smote their cattle also with hail-stones : and their flocks with hot thunder-bolts.<br>" +
+                         "<sup>49</sup> He smote their cattle also with hail-stones: and their flocks with hot thunderbolts.<br>" +
                          "<sup>50</sup> He cast upon them the furiousness of his wrath, anger, displeasure, and trouble : and sent evil angels among them.<br>" +
                          "<sup>51</sup> He made a way to his indignation, and spared not their soul from death : but gave their life over to the pestilence;<br>" +
                          "<sup>52</sup> And smote all the first-born in Egypt : the most principal and mightiest in the dwellings of Ham.<br>" +
@@ -1531,7 +1531,7 @@ psalter: {
                          "<sup>11</sup> O let the vengeance of thy servants' blood that is shed : be openly shewed upon the heathen in our sight.<br>" +
                          "<sup>12</sup> O let the sorrowful sighing of the prisoners come before thee : according to the greatness of thy power, preserve thou those that are appointed to die.<br>" +
                          "<sup>13</sup> And for the blasphemy wherewith our neighbours have blasphemed thee : reward thou them, O Lord, seven-fold into their bosom.<br>" +
-                         "<sup>14</sup> So we, that are thy people, and sheep of thy pasture, shall give thee thanks for ever : and will alway be shewing forth thy praise from generation to another.</p>" +
+                         "<sup>14</sup> So we, that are thy people, and sheep of thy pasture, shall give thee thanks for ever : and will alway be shewing forth thy praise from generation to generation.</p>" +
 
                          "<p><b>Psalm 80.</b> <i>Qui regis Israel.</i><br>" +
                          "Hear, O thou Shepherd of Israel, thou that leadest Joseph like a sheep : shew thyself also, thou that sittest upon the cherubims.<br>" +
@@ -1551,7 +1551,7 @@ psalter: {
                          "<sup>15</sup> And the place of the vineyard that thy right hand hath planted : and the branch that thou madest so strong for thyself.<br>" +
                          "<sup>16</sup> It is burnt with fire, and cut down : and they shall perish at the rebuke of thy countenance.<br>" +
                          "<sup>17</sup> Let thy hand be upon the man of thy right hand : and upon the son of man, whom thou madest so strong for thine own self.<br>" +
-                         "<sup>18</sup> So will not we go back from thee : O let us live, and we shall call upon thy Name.<br>" +
+                         "<sup>18</sup> And so will not we go back from thee : O let us live, and we shall call upon thy Name.<br>" +
                          "<sup>19</sup> Turn us again, O Lord God of hosts : shew the light of thy countenance, and we shall be whole.</p>" +
 
                          "<p><b>Psalm 81.</b> <i>Exultate Deo.</i><br>" +
@@ -1576,9 +1576,9 @@ psalter: {
                 evening: "<h3>The Psalms</h3>" +
                          "<p><b>Psalm 82.</b> <i>Deus stetit.</i><br>" +
                          "God standeth in the congregation of princes : he is a Judge among gods.<br>" +
-                         "<sup>2</sup> How long will ye give wrong judgment : and accept the persons of the ungodly?<br>" +
+                         "<sup>2</sup> How long will ye give wrong judgement : and accept the persons of the ungodly?<br>" +
                          "<sup>3</sup> Defend the poor and fatherless : see that such as are in need and necessity have right.<br>" +
-                         "<sup>4</sup> Deliver the out-cast and poor : save them from the hand of the ungodly.<br>" +
+                         "<sup>4</sup> Deliver the outcast and poor : save them from the hand of the ungodly.<br>" +
                          "<sup>5</sup> They will not be learned nor understand, but walk on still in darkness : all the foundations of the earth are out of course.<br>" +
                          "<sup>6</sup> I have said, Ye are gods : and ye are all the children of the most Highest.<br>" +
                          "<sup>7</sup> But ye shall die like men : and fall like one of the princes.<br>" +
@@ -1590,7 +1590,7 @@ psalter: {
                          "<sup>3</sup> They have imagined craftily against thy people : and taken counsel against thy secret ones.<br>" +
                          "<sup>4</sup> They have said, Come, and let us root them out, that they be no more a people : and that the name of Israel may be no more in remembrance.<br>" +
                          "<sup>5</sup> For they have cast their heads together with one consent : and are confederate against thee;<br>" +
-                         "<sup>6</sup> The tabernacles of the Edomites, and the Ismaelites : the Moabites, and Hagarens;<br>" +
+                         "<sup>6</sup> The tabernacles of the Edomites, and the Ismaelites : the Moabites and Hagarenes;<br>" +
                          "<sup>7</sup> Gebal, and Ammon, and Amalek : the Philistines, with them that dwell at Tyre.<br>" +
                          "<sup>8</sup> Assur also is joined with them : and have holpen the children of Lot.<br>" +
                          "<sup>9</sup> But do thou to them as unto the Madianites : unto Sisera, and unto Jabin at the brook of Kison;<br>" +
@@ -1645,7 +1645,7 @@ psalter: {
                          "<sup>6</sup> Give ear, Lord, unto my prayer : and ponder the voice of my humble desires.<br>" +
                          "<sup>7</sup> In the time of my trouble I will call upon thee : for thou hearest me.<br>" +
                          "<sup>8</sup> Among the gods there is none like unto thee, O Lord : there is not one that can do as thou doest.<br>" +
-                         "<sup>9</sup> All nations whom thou hast made shall come and worship thee, O Lord : and shall glorify thy Name.<br>" +
+                         "<sup>9</sup> All nations whom thou hadst made shall come and worship thee, O Lord : and shall glorify thy Name.<br>" +
                          "<sup>10</sup> For thou art great, and doest wondrous things : thou art God alone.<br>" +
                          "<sup>11</sup> Teach me thy way, O Lord, and I will walk in thy truth : O knit my heart unto thee, that I may fear thy Name.<br>" +
                          "<sup>12</sup> I will thank thee, O Lord my God, with all my heart : and will praise thy Name for evermore.<br>" +
@@ -1716,10 +1716,10 @@ psalter: {
                          "<sup>28</sup> And I will make him my first-born : higher than the kings of the earth.<br>" +
                          "<sup>29</sup> My mercy will I keep for him for evermore : and my covenant shall stand fast with him.<br>" +
                          "<sup>30</sup> His seed also will I make to endure for ever : and his throne as the days of heaven.<br>" +
-                         "<sup>31</sup> But if his children forsake my law : and walk not in my judgments;<br>" +
+                         "<sup>31</sup> But if his children forsake my law : and walk not in my judgements;<br>" +
                          "<sup>32</sup> If they break my statutes, and keep not my commandments : I will visit their offences with the rod, and their sin with scourges.<br>" +
                          "<sup>33</sup> Nevertheless, my loving-kindness will I not utterly take from him : nor suffer my truth to fail.<br>" +
-                         "<sup>34</sup> My covenant will I not break, nor alter the thing that is gone out of my lips : I have sworn once by my holiness, that I will not fail David.<br>" +
+                         "<sup>34</sup> My covenant I will not break, nor alter the thing that is gone out of my lips : I have sworn once by my holiness, that I will not fail David.<br>" +
                          "<sup>35</sup> His seed shall endure for ever : and his seat is like as the sun before me.<br>" +
                          "<sup>36</sup> He shall stand fast for evermore as the moon : and as the faithful witness in heaven.<br>" +
                          "<sup>37</sup> But thou hast abhorred and forsaken thine Anointed : and art displeased at him.<br>" +
@@ -1750,12 +1750,12 @@ psalter: {
                          "<sup>9</sup> For when thou art angry all our days are gone : we bring our years to an end, as it were a tale that is told.<br>" +
                          "<sup>10</sup> The days of our age are threescore years and ten; and though men be so strong that they come to fourscore years : yet is their strength then but labour and sorrow; so soon passeth it away, and we are gone.<br>" +
                          "<sup>11</sup> But who regardeth the power of thy wrath : for even thereafter as a man feareth, so is thy displeasure.<br>" +
-                         "<sup>12</sup> O teach us to number our days : that we may apply our hearts unto wisdom.<br>" +
+                         "<sup>12</sup> So teach us to number our days : that we may apply our hearts unto wisdom.<br>" +
                          "<sup>13</sup> Turn thee again, O Lord, at the last : and be gracious unto thy servants.<br>" +
                          "<sup>14</sup> O satisfy us with thy mercy, and that soon : so shall we rejoice and be glad all the days of our life.<br>" +
                          "<sup>15</sup> Comfort us again now after the time that thou hast plagued us : and for the years wherein we have suffered adversity.<br>" +
                          "<sup>16</sup> Shew thy servants thy work : and their children thy glory.<br>" +
-                         "<sup>17</sup> And the glorious Majesty of the Lord our God be upon us : prosper thou the work of our hands upon us, O prosper thou our handy-work.</p>" +
+                         "<sup>17</sup> And the glorious majesty of the Lord our God be upon us : prosper thou the work of our hands upon us, O prosper thou our handywork.</p>" +
 
                          "<p><b>Psalm 91.</b> <i>Qui habitat.</i><br>" +
                          "Whoso dwelleth under the defence of the most High : shall abide under the shadow of the Almighty.<br>" +
@@ -1815,7 +1815,7 @@ psalter: {
                          "<sup>12</sup> Blessed is the man whom thou chastenest, O Lord : and teachest him in thy law;<br>" +
                          "<sup>13</sup> That thou mayest give him patience in time of adversity : until the pit be digged up for the ungodly.<br>" +
                          "<sup>14</sup> For the Lord will not fail his people : neither will he forsake his inheritance;<br>" +
-                         "<sup>15</sup> Until righteousness turn again unto judgment : all such as are true in heart shall follow it.<br>" +
+                         "<sup>15</sup> Until righteousness turn again unto judgement : all such as are true in heart shall follow it.<br>" +
                          "<sup>16</sup> Who will rise up with me against the wicked : or who will take my part against the evil-doers?<br>" +
                          "<sup>17</sup> If the Lord had not helped me : it had not failed but my soul had been put to silence.<br>" +
                          "<sup>18</sup> But when I said, My foot hath slipt : thy mercy, O Lord, held me up.<br>" +
@@ -1857,13 +1857,13 @@ psalter: {
 
                          "<p><b>Psalm 97.</b> <i>Dominus regnavit.</i><br>" +
                          "The Lord is King, the earth may be glad thereof : yea, the multitude of the isles may be glad thereof.<br>" +
-                         "<sup>2</sup> Clouds and darkness are round about him : righteousness and judgment are the habitation of his seat.<br>" +
+                         "<sup>2</sup> Clouds and darkness are round about him : righteousness and judgement are the habitation of his seat.<br>" +
                          "<sup>3</sup> There shall go a fire before him : and burn up his enemies on every side.<br>" +
                          "<sup>4</sup> His lightnings gave shine unto the world : the earth saw it, and was afraid.<br>" +
                          "<sup>5</sup> The hills melted like wax at the presence of the Lord : at the presence of the Lord of the whole earth.<br>" +
                          "<sup>6</sup> The heavens have declared his righteousness : and all the people have seen his glory.<br>" +
                          "<sup>7</sup> Confounded be all they that worship carved images, and that delight in vain gods : worship him, all ye gods.<br>" +
-                         "<sup>8</sup> Sion heard of it, and rejoiced : and the daughters of Judah were glad, because of thy judgments, O Lord.<br>" +
+                         "<sup>8</sup> Sion heard of it, and rejoiced : and the daughters of Judah were glad, because of thy judgements, O Lord.<br>" +
                          "<sup>9</sup> For thou, Lord, art higher than all that are in the earth : thou art exalted far above all gods.<br>" +
                          "<sup>10</sup> O ye that love the Lord, see that ye hate the thing which is evil : the Lord preserveth the souls of his saints; he shall deliver them from the hand of the ungodly.<br>" +
                          "<sup>11</sup> There is sprung up a light for the righteous : and joyful gladness for such as are true-hearted.<br>" +
@@ -1883,10 +1883,10 @@ psalter: {
                          "<sup>10</sup> With righteousness shall he judge the world : and the people with equity.</p>" +
 
                          "<p><b>Psalm 99.</b> <i>Dominus regnavit.</i><br>" +
-                         "The Lord is King, be the people never so impatient : he sitteth between the cherubims, be the earth never so unquiet.<br>" +
+                         "The Lord is King, be the people never so unpatient : he sitteth between the cherubims, be the earth never so unquiet.<br>" +
                          "<sup>2</sup> The Lord is great in Sion : and high above all people.<br>" +
                          "<sup>3</sup> They shall give thanks unto thy Name : which is great, wonderful, and holy.<br>" +
-                         "<sup>4</sup> The King's power loveth judgment; thou hast prepared equity : thou hast executed judgment and righteousness in Jacob.<br>" +
+                         "<sup>4</sup> The King's power loveth judgement; thou hast prepared equity: thou hast executed judgement and righteousness in Jacob.<br>" +
                          "<sup>5</sup> O magnify the Lord our God : and fall down before his footstool, for he is holy.<br>" +
                          "<sup>6</sup> Moses and Aaron among his priests, and Samuel among such as call upon his Name : these called upon the Lord, and he heard them.<br>" +
                          "<sup>7</sup> He spake unto them out of the cloudy pillar : for they kept his testimonies, and the law that he gave them.<br>" +
@@ -1900,7 +1900,7 @@ psalter: {
                          "<sup>4</sup> For the Lord is gracious, his mercy is everlasting : and his truth endureth from generation to generation.</p>" +
 
                          "<p><b>Psalm 101.</b> <i>Misericordiam et judicium.</i><br>" +
-                         "My song shall be of mercy and judgment : unto thee, O Lord, will I sing.<br>" +
+                         "My song shall be of mercy and judgement : unto thee, O Lord, will I sing.<br>" +
                          "<sup>2</sup> O let me have understanding : in the way of godliness.<br>" +
                          "<sup>3</sup> When wilt thou come unto me : I will walk in my house with a perfect heart.<br>" +
                          "<sup>4</sup> I will take no wicked thing in hand; I hate the sins of unfaithfulness : there shall no such cleave unto me.<br>" +
@@ -1917,12 +1917,12 @@ psalter: {
                          "<p><b>Psalm 102.</b> <i>Domine, exaudi.</i><br>" +
                          "Hear my prayer, O Lord : and let my crying come unto thee.<br>" +
                          "<sup>2</sup> Hide not thy face from me in the time of my trouble : incline thine ear unto me when I call; O hear me, and that right soon.<br>" +
-                         "<sup>3</sup> For my days are consumed away like smoke : and my bones are burnt up as it were a fire-brand.<br>" +
+                         "<sup>3</sup> For my days are consumed away like smoke : and my bones are burnt up as it were a firebrand.<br>" +
                          "<sup>4</sup> My heart is smitten down, and withered like grass : so that I forget to eat my bread.<br>" +
                          "<sup>5</sup> For the voice of my groaning : my bones will scarce cleave to my flesh.<br>" +
                          "<sup>6</sup> I am become like a pelican in the wilderness : and like an owl that is in the desert.<br>" +
                          "<sup>7</sup> I have watched, and am even as it were a sparrow : that sitteth alone upon the house-top.<br>" +
-                         "<sup>8</sup> My enemies revile me all the day long : and they that are mad upon me are sworn together against me.<br>" +
+                         "<sup>8</sup> Mine enemies revile me all the day long : and they that are mad upon me are sworn together against me.<br>" +
                          "<sup>9</sup> For I have eaten ashes as it were bread : and mingled my drink with weeping;<br>" +
                          "<sup>10</sup> And that because of thine indignation and wrath : for thou hast taken me up, and cast me down.<br>" +
                          "<sup>11</sup> My days are gone like a shadow : and I am withered like grass.<br>" +
@@ -1950,7 +1950,7 @@ psalter: {
                          "<sup>3</sup> Who forgiveth all thy sin : and healeth all thine infirmities;<br>" +
                          "<sup>4</sup> Who saveth thy life from destruction : and crowneth thee with mercy and loving-kindness;<br>" +
                          "<sup>5</sup> Who satisfieth thy mouth with good things : making thee young and lusty as an eagle.<br>" +
-                         "<sup>6</sup> The Lord executeth righteousness and judgment : for all them that are oppressed with wrong.<br>" +
+                         "<sup>6</sup> The Lord executeth righteousness and judgement : for all them that are oppressed with wrong.<br>" +
                          "<sup>7</sup> He shewed his ways unto Moses : his works unto the children of Israel.<br>" +
                          "<sup>8</sup> The Lord is full of compassion and mercy : long-suffering, and of great goodness.<br>" +
                          "<sup>9</sup> He will not alway be chiding : neither keepeth he his anger for ever.<br>" +
@@ -2012,9 +2012,9 @@ psalter: {
                          "<sup>2</sup> O let your songs be of him, and praise him : and let your talking be of all his wondrous works.<br>" +
                          "<sup>3</sup> Rejoice in his holy Name : let the heart of them rejoice that seek the Lord.<br>" +
                          "<sup>4</sup> Seek the Lord and his strength : seek his face evermore.<br>" +
-                         "<sup>5</sup> Remember the marvellous works that he hath done : his wonders, and the judgments of his mouth;<br>" +
+                         "<sup>5</sup> Remember the marvellous works that he hath done : his wonders, and the judgements of his mouth.<br>" +
                          "<sup>6</sup> O ye seed of Abraham his servant : ye children of Jacob his chosen.<br>" +
-                         "<sup>7</sup> He is the Lord our God : his judgments are in all the world.<br>" +
+                         "<sup>7</sup> He is the Lord our God : his judgements are in all the world.<br>" +
                          "<sup>8</sup> He hath been alway mindful of his covenant and promise : that he made to a thousand generations;<br>" +
                          "<sup>9</sup> Even the covenant that he made with Abraham : and the oath that he sware unto Isaac;<br>" +
                          "<sup>10</sup> And appointed the same unto Jacob for a law : and to Israel for an everlasting testament;<br>" +
@@ -2057,14 +2057,14 @@ psalter: {
                          "<p><b>Psalm 106.</b> <i>Confitemini Domino.</i><br>" +
                          "O give thanks unto the Lord, for he is gracious : and his mercy endureth for ever.<br>" +
                          "<sup>2</sup> Who can express the noble acts of the Lord : or shew forth all his praise?<br>" +
-                         "<sup>3</sup> Blessed are they that alway keep judgment : and do righteousness.<br>" +
+                         "<sup>3</sup> Blessed are they that alway keep judgement : and do righteousness.<br>" +
                          "<sup>4</sup> Remember me, O Lord, according to the favour that thou bearest unto thy people : O visit me with thy salvation;<br>" +
                          "<sup>5</sup> That I may see the felicity of thy chosen : and rejoice in the gladness of thy people, and give thanks with thine inheritance.<br>" +
                          "<sup>6</sup> We have sinned with our fathers : we have done amiss, and dealt wickedly.<br>" +
                          "<sup>7</sup> Our fathers regarded not thy wonders in Egypt, neither kept they thy great goodness in remembrance : but were disobedient at the sea, even at the Red sea.<br>" +
                          "<sup>8</sup> Nevertheless, he helped them for his Name's sake : that he might make his power to be known.<br>" +
                          "<sup>9</sup> He rebuked the Red sea also, and it was dried up : so he led them through the deep, as through a wilderness.<br>" +
-                         "<sup>10</sup> And he saved them from the adversary's hand : and delivered them from the hand of the enemy.<br>" +
+                         "<sup>10</sup> And he saved them from the adversaries' hand : and delivered them from the hand of the enemy.<br>" +
                          "<sup>11</sup> As for those that troubled them, the waters overwhelmed them : there was not one of them left.<br>" +
                          "<sup>12</sup> Then believed they his words : and sang praise unto him.<br>" +
                          "<sup>13</sup> But within a while they forgat his works : and would not abide his counsel.<br>" +
@@ -2091,10 +2091,10 @@ psalter: {
                          "<sup>34</sup> Neither destroyed they the heathen : as the Lord commanded them;<br>" +
                          "<sup>35</sup> But were mingled among the heathen : and learned their works.<br>" +
                          "<sup>36</sup> Insomuch that they worshipped their idols, which turned to their own decay : yea, they offered their sons and their daughters unto devils;<br>" +
-                         "<sup>37</sup> And shed innocent blood, even the blood of their sons and of their daughters : whom they offered unto the idols of Canaan; and the land was defiled with blood.<br>" +
+                         "<sup>37</sup> And shed innocent blood, even the blood of their sons and of their daughters : whom they had offered unto the idols of Canaan; and the land was defiled with blood.<br>" +
                          "<sup>38</sup> Thus were they stained with their own works : and went a whoring with their own inventions.<br>" +
                          "<sup>39</sup> Therefore was the wrath of the Lord kindled against his people : insomuch that he abhorred his own inheritance.<br>" +
-                         "<sup>40</sup> And he gave them over into the hand of the heathen : and they that hated them were lords over them.<br>" +
+                         "<sup>40</sup> And he gave them over into the hands of the heathen : and they that hated them were lords over them.<br>" +
                          "<sup>41</sup> Their enemies oppressed them : and had them in subjection.<br>" +
                          "<sup>42</sup> Many a time did he deliver them : but they rebelled against him with their own inventions, and were brought down in their wickedness.<br>" +
                          "<sup>43</sup> Nevertheless, when he saw their adversity : he heard their complaint.<br>" +
@@ -2131,7 +2131,7 @@ psalter: {
                          "<sup>24</sup> These men see the works of the Lord : and his wonders in the deep.<br>" +
                          "<sup>25</sup> For at his word the stormy wind ariseth : which lifteth up the waves thereof.<br>" +
                          "<sup>26</sup> They are carried up to the heaven, and down again to the deep : their soul melteth away because of the trouble.<br>" +
-                         "<sup>27</sup> They reel to and fro, and stagger like a drunken man : and are at their wit's end.<br>" +
+                         "<sup>27</sup> They reel to and fro, and stagger like a drunken man : and are at their wits' end.<br>" +
                          "<sup>28</sup> So when they cry unto the Lord in their trouble : he delivereth them out of their distress.<br>" +
                          "<sup>29</sup> For he maketh the storm to cease : so that the waves thereof are still.<br>" +
                          "<sup>30</sup> Then are they glad, because they are at rest : and so he bringeth them unto the haven where they would be.<br>" +
@@ -2165,7 +2165,7 @@ psalter: {
                          "<sup>12</sup> O help us against the enemy : for vain is the help of man.<br>" +
                          "<sup>13</sup> Through God we shall do great acts : and it is he that shall tread down our enemies.</p>" +
 
-                         "<p><b>Psalm 109.</b> <i>Deus laudum.</i><br>" +
+                         "<p><b>Psalm 109.</b> <i>Deus, laudem.</i><br>" +
                          "Hold not thy tongue, O God of my praise : for the mouth of the ungodly, yea, the mouth of the deceitful is opened upon me.<br>" +
                          "<sup>2</sup> And they have spoken against me with false tongues : they compassed me about also with words of hatred, and fought against me without a cause.<br>" +
                          "<sup>3</sup> For the love that I had unto them, lo, they take now my contrary part : but I give myself unto prayer.<br>" +
@@ -2195,7 +2195,7 @@ psalter: {
                          "<sup>27</sup> Though they curse, yet bless thou : and let them be confounded that rise up against me; but let thy servant rejoice.<br>" +
                          "<sup>28</sup> Let mine adversaries be clothed with shame : and let them cover themselves with their own confusion, as with a cloke.<br>" +
                          "<sup>29</sup> As for me, I will give great thanks unto the Lord with my mouth : and praise him among the multitude;<br>" +
-                         "<sup>30</sup> For he shall stand at the right hand of the poor : to save his soul from unrighteous judges.</p>"
+                         "<sup>30</sup> For he shall stand at the right hand of the poor : to save his soul from the unrighteous judges.</p>"
             },
             day23: {
                 morning: "<h3>The Psalms</h3>" +
@@ -2215,7 +2215,7 @@ psalter: {
                          "<sup>4</sup> The merciful and gracious Lord hath so done his marvellous works : that they ought to be had in remembrance.<br>" +
                          "<sup>5</sup> He hath given meat unto them that fear him : he shall ever be mindful of his covenant.<br>" +
                          "<sup>6</sup> He hath shewed his people the power of his works : that he may give them the heritage of the heathen.<br>" +
-                         "<sup>7</sup> The works of his hands are verity and judgment : all his commandments are true.<br>" +
+                         "<sup>7</sup> The works of his hands are verity and judgement : all his commandments are true.<br>" +
                          "<sup>8</sup> They stand fast for ever and ever : and are done in truth and equity.<br>" +
                          "<sup>9</sup> He sent redemption unto his people : he hath commanded his covenant for ever; holy and reverend is his Name.<br>" +
                          "<sup>10</sup> The fear of the Lord is the beginning of wisdom : a good understanding have all they that do thereafter; the praise of it endureth for ever.</p>" +
@@ -2335,7 +2335,7 @@ psalter: {
                          "<sup>4</sup> Thou hast charged : that we shall diligently keep thy commandments.<br>" +
                          "<sup>5</sup> O that my ways were made so direct : that I might keep thy statutes!<br>" +
                          "<sup>6</sup> So shall I not be confounded : while I have respect unto all thy commandments.<br>" +
-                         "<sup>7</sup> I will thank thee with an unfeigned heart : when I shall have learned the judgments of thy righteousness.<br>" +
+                         "<sup>7</sup> I will thank thee with an unfeigned heart : when I shall have learned the judgements of thy righteousness.<br>" +
                          "<sup>8</sup> I will keep thy ceremonies : O forsake me not utterly.</p>" +
 
                          "<p><i>In quo corriget?</i><br>" +
@@ -2343,7 +2343,7 @@ psalter: {
                          "<sup>10</sup> With my whole heart have I sought thee : O let me not go wrong out of thy commandments.<br>" +
                          "<sup>11</sup> Thy words have I hid within my heart : that I should not sin against thee.<br>" +
                          "<sup>12</sup> Blessed art thou, O Lord : O teach me thy statutes.<br>" +
-                         "<sup>13</sup> With my lips have I been telling : of all the judgments of thy mouth.<br>" +
+                         "<sup>13</sup> With my lips have I been telling : of all the judgements of thy mouth.<br>" +
                          "<sup>14</sup> I have had as great delight in the way of thy testimonies : as in all manner of riches.<br>" +
                          "<sup>15</sup> I will talk of thy commandments : and have respect unto thy ways.<br>" +
                          "<sup>16</sup> My delight shall be in thy statutes : and I will not forget thy word.</p>" +
@@ -2352,7 +2352,7 @@ psalter: {
                          "<sup>17</sup> O do well unto thy servant : that I may live, and keep thy word.<br>" +
                          "<sup>18</sup> Open thou mine eyes : that I may see the wondrous things of thy law.<br>" +
                          "<sup>19</sup> I am a stranger upon earth : O hide not thy commandments from me.<br>" +
-                         "<sup>20</sup> My soul breaketh out for the very fervent desire : that it hath alway unto thy judgments.<br>" +
+                         "<sup>20</sup> My soul breaketh out for the very fervent desire : that it hath alway unto thy judgements.<br>" +
                          "<sup>21</sup> Thou hast rebuked the proud : and cursed are they that do err from thy commandments.<br>" +
                          "<sup>22</sup> O turn from me shame and rebuke : for I have kept thy testimonies.<br>" +
                          "<sup>23</sup> Princes also did sit and speak against me : but thy servant is occupied in thy statutes.<br>" +
@@ -2364,7 +2364,7 @@ psalter: {
                          "<sup>27</sup> Make me to understand the way of thy commandments : and so shall I talk of thy wondrous works.<br>" +
                          "<sup>28</sup> My soul melteth away for very heaviness : comfort thou me according unto thy word.<br>" +
                          "<sup>29</sup> Take from me the way of lying : and cause thou me to make much of thy law.<br>" +
-                         "<sup>30</sup> I have chosen the way of truth : and thy judgments have I laid before me.<br>" +
+                         "<sup>30</sup> I have chosen the way of truth : and thy judgements have I laid before me.<br>" +
                          "<sup>31</sup> I have stuck unto thy testimonies : O Lord, confound me not.<br>" +
                          "<sup>32</sup> I will run the way of thy commandments : when thou hast set my heart at liberty.</p>"
             },
@@ -2377,13 +2377,13 @@ psalter: {
                          "<sup>36</sup> Incline my heart unto thy testimonies : and not to covetousness.<br>" +
                          "<sup>37</sup> O turn away mine eyes, lest they behold vanity : and quicken thou me in thy way.<br>" +
                          "<sup>38</sup> O stablish thy word in thy servant : that I may fear thee.<br>" +
-                         "<sup>39</sup> Take away the rebuke that I am afraid of : for thy judgments are good.<br>" +
+                         "<sup>39</sup> Take away the rebuke that I am afraid of : for thy judgements are good.<br>" +
                          "<sup>40</sup> Behold, my delight is in thy commandments : O quicken me in thy righteousness.</p>" +
 
                          "<p><i>Et veniat super me.</i><br>" +
                          "<sup>41</sup> Let thy loving mercy come also unto me, O Lord : even thy salvation, according unto thy word.<br>" +
                          "<sup>42</sup> So shall I make answer unto my blasphemers : for my trust is in thy word.<br>" +
-                         "<sup>43</sup> O take not the word of thy truth utterly out of my mouth : for my hope is in thy judgments.<br>" +
+                         "<sup>43</sup> O take not the word of thy truth utterly out of my mouth : for my hope is in thy judgements.<br>" +
                          "<sup>44</sup> So shall I alway keep thy law : yea, for ever and ever.<br>" +
                          "<sup>45</sup> And I will walk at liberty : for I seek thy commandments.<br>" +
                          "<sup>46</sup> I will speak of thy testimonies also, even before kings : and will not be ashamed.<br>" +
@@ -2394,7 +2394,7 @@ psalter: {
                          "<sup>49</sup> O think upon thy servant, as concerning thy word : wherein thou hast caused me to put my trust.<br>" +
                          "<sup>50</sup> The same is my comfort in my trouble : for thy word hath quickened me.<br>" +
                          "<sup>51</sup> The proud have had me exceedingly in derision : yet have I not shrinked from thy law.<br>" +
-                         "<sup>52</sup> For I remembered thine everlasting judgments, O Lord : and received comfort.<br>" +
+                         "<sup>52</sup> For I remembered thine everlasting judgements, O Lord : and received comfort.<br>" +
                          "<sup>53</sup> I am horribly afraid : for the ungodly that forsake thy law.<br>" +
                          "<sup>54</sup> Thy statutes have been my songs : in the house of my pilgrimage.<br>" +
                          "<sup>55</sup> I have thought upon thy Name, O Lord, in the night-season : and have kept thy law.<br>" +
@@ -2406,7 +2406,7 @@ psalter: {
                          "<sup>59</sup> I called mine own ways to remembrance : and turned my feet unto thy testimonies.<br>" +
                          "<sup>60</sup> I made haste, and prolonged not the time : to keep thy commandments.<br>" +
                          "<sup>61</sup> The congregations of the ungodly have robbed me : but I have not forgotten thy law.<br>" +
-                         "<sup>62</sup> At midnight I will rise to give thanks unto thee : because of thy righteous judgments.<br>" +
+                         "<sup>62</sup> At midnight I will rise to give thanks unto thee : because of thy righteous judgements.<br>" +
                          "<sup>63</sup> I am a companion of all them that fear thee : and keep thy commandments.<br>" +
                          "<sup>64</sup> The earth, O Lord, is full of thy mercy : O teach me thy statutes.</p>" +
 
@@ -2424,7 +2424,7 @@ psalter: {
                          "<p><i>Manus tuae fecerunt me.</i><br>" +
                          "<sup>73</sup> Thy hands have made me and fashioned me : O give me understanding, that I may learn thy commandments.<br>" +
                          "<sup>74</sup> They that fear thee will be glad when they see me : because I have put my trust in thy word.<br>" +
-                         "<sup>75</sup> I know, O Lord, that thy judgments are right : and that thou of very faithfulness hast caused me to be troubled.<br>" +
+                         "<sup>75</sup> I know, O Lord, that thy judgements are right : and that thou of very faithfulness hast caused me to be troubled.<br>" +
                          "<sup>76</sup> O let thy merciful kindness be my comfort : according to thy word unto thy servant.<br>" +
                          "<sup>77</sup> O let thy loving mercies come unto me, that I may live : for thy law is my delight.<br>" +
                          "<sup>78</sup> Let the proud be confounded, for they go wickedly about to destroy me : but I will be occupied in thy commandments.<br>" +
@@ -2457,7 +2457,7 @@ psalter: {
                          "<sup>99</sup> I have more understanding than my teachers : for thy testimonies are my study.<br>" +
                          "<sup>100</sup> I am wiser than the aged : because I keep thy commandments.<br>" +
                          "<sup>101</sup> I have refrained my feet from every evil way : that I may keep thy word.<br>" +
-                         "<sup>102</sup> I have not shrunk from thy judgments : for thou teachest me.<br>" +
+                         "<sup>102</sup> I have not shrunk from thy judgements : for thou teachest me.<br>" +
                          "<sup>103</sup> O how sweet are thy words unto my throat : yea, sweeter than honey unto my mouth.<br>" +
                          "<sup>104</sup> Through thy commandments I get understanding : therefore I hate all evil ways.</p>"
             },
@@ -2465,9 +2465,9 @@ psalter: {
                 morning: "<h3>The Psalms</h3>" +
                          "<p><i>Lucerna pedibus meis.</i><br>" +
                          "<sup>105</sup> Thy word is a lantern unto my feet : and a light unto my paths.<br>" +
-                         "<sup>106</sup> I have sworn, and am stedfastly purposed : to keep thy righteous judgments.<br>" +
+                         "<sup>106</sup> I have sworn, and am stedfastly purposed : to keep thy righteous judgements.<br>" +
                          "<sup>107</sup> I am troubled above measure : quicken me, O Lord, according to thy word.<br>" +
-                         "<sup>108</sup> Let the free-will offerings of my mouth please thee, O Lord : and teach me thy judgments.<br>" +
+                         "<sup>108</sup> Let the free-will offerings of my mouth please thee, O Lord : and teach me thy judgements.<br>" +
                          "<sup>109</sup> My soul is alway in my hand : yet do I not forget thy law.<br>" +
                          "<sup>110</sup> The ungodly have laid a snare for me : but yet I swerved not from thy commandments.<br>" +
                          "<sup>111</sup> Thy testimonies have I claimed as mine heritage for ever : and why? they are the very joy of my heart.<br>" +
@@ -2481,7 +2481,7 @@ psalter: {
                          "<sup>117</sup> Hold thou me up, and I shall be safe : yea, my delight shall be ever in thy statutes.<br>" +
                          "<sup>118</sup> Thou hast trodden down all them that depart from thy statutes : for they imagine but deceit.<br>" +
                          "<sup>119</sup> Thou puttest away all the ungodly of the earth like dross : therefore I love thy testimonies.<br>" +
-                         "<sup>120</sup> My flesh trembleth for fear of thee : and I am afraid of thy judgments.</p>" +
+                         "<sup>120</sup> My flesh trembleth for fear of thee : and I am afraid of thy judgements.</p>" +
 
                          "<p><i>Feci judicium.</i><br>" +
                          "<sup>121</sup> I deal with the thing that is lawful and right : O give me not over unto mine oppressors.<br>" +
@@ -2504,7 +2504,7 @@ psalter: {
                          "<sup>136</sup> Mine eyes gush out with water : because men keep not thy law.</p>" +
 
                          "<p><i>Justus es, Domine.</i><br>" +
-                         "<sup>137</sup> Righteous art thou, O Lord : and true is thy judgment.<br>" +
+                         "<sup>137</sup> RIGHTEOUS art thou, O Lord : and true is thy judgement.<br>" +
                          "<sup>138</sup> The testimonies that thou hast commanded : are exceeding righteous and true.<br>" +
                          "<sup>139</sup> My zeal hath even consumed me : because mine enemies have forgotten thy words.<br>" +
                          "<sup>140</sup> Thy word is tried to the uttermost : and thy servant loveth it.<br>" +
@@ -2532,13 +2532,13 @@ psalter: {
                          "<sup>157</sup> Many there are that trouble me, and persecute me : yet do I not swerve from thy testimonies.<br>" +
                          "<sup>158</sup> It grieveth me when I see the transgressors : because they keep not thy law.<br>" +
                          "<sup>159</sup> Consider, O Lord, how I love thy commandments : O quicken me, according to thy loving-kindness.<br>" +
-                         "<sup>160</sup> Thy word is true from everlasting : all the judgments of thy righteousness endure for evermore.</p>" +
+                         "<sup>160</sup> Thy word is true from everlasting : all the judgements of thy righteousness endure for evermore.</p>" +
 
                          "<p><i>Principes persecuti sunt.</i><br>" +
                          "<sup>161</sup> Princes have persecuted me without a cause : but my heart standeth in awe of thy word.<br>" +
                          "<sup>162</sup> I am as glad of thy word : as one that findeth great spoils.<br>" +
                          "<sup>163</sup> As for lies, I hate and abhor them : but thy law do I love.<br>" +
-                         "<sup>164</sup> Seven times a day do I praise thee : because of thy righteous judgments.<br>" +
+                         "<sup>164</sup> Seven times a day do I praise thee : because of thy righteous judgements.<br>" +
                          "<sup>165</sup> Great is the peace that they have who love thy law : and they are not offended at it.<br>" +
                          "<sup>166</sup> Lord, I have looked for thy saving health : and done after thy commandments.<br>" +
                          "<sup>167</sup> My soul hath kept thy testimonies : and loved them exceedingly.<br>" +
@@ -2551,7 +2551,7 @@ psalter: {
                          "<sup>172</sup> Yea, my tongue shall sing of thy word : for all thy commandments are righteous.<br>" +
                          "<sup>173</sup> Let thine hand help me : for I have chosen thy commandments.<br>" +
                          "<sup>174</sup> I have longed for thy saving health, O Lord : and in thy law is my delight.<br>" +
-                         "<sup>175</sup> O let my soul live, and it shall praise thee : and thy judgments shall help me.<br>" +
+                         "<sup>175</sup> O let my soul live, and it shall praise thee : and thy judgements shall help me.<br>" +
                          "<sup>176</sup> I have gone astray like a sheep that is lost : O seek thy servant, for I do not forget thy commandments.</p>"
             },day27: {
                 morning: "<h3>The Psalms</h3>" +
@@ -2578,7 +2578,7 @@ psalter: {
                          "<sup>2</sup> Our feet shall stand in thy gates : O Jerusalem.<br>" +
                          "<sup>3</sup> Jerusalem is built as a city : that is at unity in itself.<br>" +
                          "<sup>4</sup> For thither the tribes go up, even the tribes of the Lord : to testify unto Israel, to give thanks unto the Name of the Lord.<br>" +
-                         "<sup>5</sup> For there is the seat of judgment : even the seat of the house of David.<br>" +
+                         "<sup>5</sup> For there is the seat of judgement : even the seat of the house of David.<br>" +
                          "<sup>6</sup> O pray for the peace of Jerusalem : they shall prosper that love thee.<br>" +
                          "<sup>7</sup> Peace be within thy walls : and plenteousness within thy palaces.<br>" +
                          "<sup>8</sup> For my brethren and companions' sakes : I will wish thee prosperity.<br>" +
@@ -2785,7 +2785,7 @@ psalter: {
                          "<sup>12</sup> For my reins are thine : thou hast covered me in my mother's womb.<br>" +
                          "<sup>13</sup> I will give thanks unto thee, for I am fearfully and wonderfully made : marvellous are thy works, and that my soul knoweth right well.<br>" +
                          "<sup>14</sup> My bones are not hid from thee : though I be made secretly, and fashioned beneath in the earth.<br>" +
-                         "<sup>15</sup> Thine eyes did see my substance, yet being imperfect : and in thy book were all my members written;<br>" +
+                         "<sup>15</sup> Thine eyes did see my substance, yet being unperfect : and in thy book were all my members written;<br>" +
                          "<sup>16</sup> Which day by day were fashioned : when as yet there was none of them.<br>" +
                          "<sup>17</sup> How dear are thy counsels unto me, O God : O how great is the sum of them!<br>" +
                          "<sup>18</sup> If I tell them, they are more in number than the sand : when I wake up I am present with thee.<br>" +
@@ -2799,11 +2799,11 @@ psalter: {
                          "<p><b>Psalm 140.</b> <i>Eripe me, Domine.</i><br>" +
                          "Deliver me, O Lord, from the evil man : and preserve me from the wicked man.<br>" +
                          "<sup>2</sup> Who imagine mischief in their hearts : and stir up strife all the day long.<br>" +
-                         "<sup>3</sup> They have sharpened their tongues like a serpent : adder's poison is under their lips.<br>" +
+                         "<sup>3</sup> They have sharpened their tongues like a serpent : adders' poison is under their lips.<br>" +
                          "<sup>4</sup> Keep me, O Lord, from the hands of the ungodly : preserve me from the wicked men, who are purposed to overthrow my goings.<br>" +
                          "<sup>5</sup> The proud have laid a snare for me, and spread a net abroad with cords : yea, and set traps in my way.<br>" +
                          "<sup>6</sup> I said unto the Lord, Thou art my God : hear the voice of my prayers, O Lord.<br>" +
-                         "<sup>7</sup> O Lord God, thou strength of my health : thou hast covered my head in the day of battle.<br>" +
+                         "<sup>7</sup> O Lord God, thou strength of my health : thou hast covered my head in the day of the battle.<br>" +
                          "<sup>8</sup> Let not the ungodly have his desire, O Lord : let not his mischievous imagination prosper, lest they be too proud.<br>" +
                          "<sup>9</sup> Let the mischief of their own lips fall upon the head of them : that compass me about.<br>" +
                          "<sup>10</sup> Let hot burning coals fall upon them : let them be cast into the fire, and into the pit, that they never rise up again.<br>" +
@@ -2838,7 +2838,7 @@ psalter: {
 
                          "<p><b>Psalm 143.</b> <i>Domine, exaudi.</i><br>" +
                          "Hear my prayer, O Lord, and consider my desire : hearken unto me for thy truth and righteousness' sake.<br>" +
-                         "<sup>2</sup> And enter not into judgment with thy servant : for in thy sight shall no man living be justified.<br>" +
+                         "<sup>2</sup> And enter not into judgement with thy servant : for in thy sight shall no man living be justified.<br>" +
                          "<sup>3</sup> For the enemy hath persecuted my soul; he hath smitten my life down to the ground : he hath laid me in the darkness, as the men that have been long dead.<br>" +
                          "<sup>4</sup> Therefore is my spirit vexed within me : and my heart within me is desolate.<br>" +
                          "<sup>5</sup> Yet do I remember the time past; I muse upon all thy works : yea, I exercise myself in the works of thy hands.<br>" +
@@ -2939,7 +2939,7 @@ psalter: {
                          "<sup>9</sup> Mountains and all hills : fruitful trees and all cedars;<br>" +
                          "<sup>10</sup> Beasts and all cattle : worms and feathered fowls;<br>" +
                          "<sup>11</sup> Kings of the earth and all people : princes and all judges of the world;<br>" +
-                         "<sup>12</sup> Let them praise the Name of the Lord : for his Name only is excellent, and his praise above heaven and earth.<br>" +
+                         "<sup>12</sup> Young men and maidens, old men and children, praise the Name of the Lord : for his Name only is excellent, and his praise above heaven and earth.<br>" +
                          "<sup>13</sup> He shall exalt the horn of his people; all his saints shall praise him : even the children of Israel, even the people that serveth him.</p>" +
 
                          "<p><b>Psalm 149.</b> <i>Cantate Domino.</i><br>" +
