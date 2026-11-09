@@ -17,7 +17,7 @@
 /* 0.2.4: bold-italic congregational repetitions, scoped to the Litany. */
 #service .litany-kyrie .response{font-weight:700;font-style:italic}
 #service .optional-petition{color:inherit;font-style:italic}
-#service .canticle-emphasis{color:inherit;font-style:italic}
+#service .canticle-emphasis,#service .creed-emphasis{color:inherit;font-style:italic}
 #black-letter-label{color:var(--ink);font-size:.88rem}
 #office-day-label{color:var(--muted);font-size:.79rem}
 .automatic-reason{font-size:.81rem;color:var(--muted);margin:.5rem 0}
@@ -130,15 +130,16 @@ select:disabled{opacity:.8}
 <p>The source's St. Stephen reading, <em>Ecclesiastes 4</em>, remains flagged rather than silently changed to <em>Ecclesiasticus 4</em>. American state adaptations and the additional intentions are the project owner's directions, not a claim to reproduce an unmodified Church of England edition. Presidential forms come from the supplied document. January 20 is an annual intention, moved to January 21 only when January 20 is Sunday. It does not duplicate a presidential prayer.</p>
 <h3>Sources</h3><p>Communion readings: <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/xmas.html" target="_blank" rel="noopener noreferrer">Advent to Quinquagesima</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/lent.html" target="_blank" rel="noopener noreferrer">Lent and Holy Week</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/easter.html" target="_blank" rel="noopener noreferrer">Easter to Whitsun</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/trinity.html" target="_blank" rel="noopener noreferrer">Trinity season</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/saints.html" target="_blank" rel="noopener noreferrer">Saints</a>. Offertory wording was also checked against the <a href="https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/book-common-prayer/lords-supper-or-holy-communion" target="_blank" rel="noopener noreferrer">Church of England Communion text</a>; its reading "specially" in Galatians 6 is used instead of "specialty" in the other transcription.</p><p><a href="https://www.eskimo.com/~lhowell/bcp1662/daily/morning.html" target="_blank" rel="noopener noreferrer">Morning Prayer</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/daily/evening.html" target="_blank" rel="noopener noreferrer">Evening Prayer</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/daily/litany.html" target="_blank" rel="noopener noreferrer">Litany</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/daily/prayers.html" target="_blank" rel="noopener noreferrer">Prayers</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/daily/thanksgivings.html" target="_blank" rel="noopener noreferrer">Thanksgivings</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/communion/index.html" target="_blank" rel="noopener noreferrer">Communion and complete directions</a> / <a href="https://www.eskimo.com/~lhowell/bcp1662/info/tables/rules.html" target="_blank" rel="noopener noreferrer">Feasts, vigils and fasts</a>.</p>
 <p>Online transcriptions can contain later amendments and typographical errors. Priest-only acts remain labeled: this display does not turn them into lay prayers. For public liturgical use, compare the service with the authoritative printed book and the minister's directions.</p>
-<h3>Code checks</h3><p>The button below runs the earlier foundation checks, not a complete textual or liturgical certification of this service renderer.</p><button id="checks">Run foundation checks</button><pre id="check-result"></pre><p>Service renderer version 0.2.7. Calendar, lesson references, prayer data and foundation code are bundled in this index.html; the old separate foundation files may remain but are not loaded by this page. No account or installation is needed. Internet access is required for external readings. Preferences are stored locally in this browser; no account database is used.</p>
+<h3>Corrections in version 0.2.8</h3><p>The first Morning Prayer lesson for the 23rd Sunday after Trinity is Proverbs 11, correcting Proverbs 9 in Calendar!B436 of the original workbook. The original value and authority are recorded with the data and in the lesson's Reading source disclosure; other appointments remain unchanged. In both Communion modes, the Church Militant invitation is spoken prayer text, and the requested Incarnation clause of the Nicene Creed is italicized. In the Litany, the two "O Lord, arise" answers and the answering half of the Gloria are bold. Other Litany wording and saved preferences are unchanged.</p>
+<h3>Code checks</h3><p>The button below runs the earlier foundation checks, not a complete textual or liturgical certification of this service renderer.</p><button id="checks">Run foundation checks</button><pre id="check-result"></pre><p>Service renderer version 0.2.8. Calendar, lesson references, prayer data and foundation code are bundled in this index.html; the old separate foundation files may remain but are not loaded by this page. No account or installation is needed. Internet access is required for external readings. Preferences are stored locally in this browser; no account database is used.</p>
 </details>
-<footer class="footer">BCP 1662 / Daily Prayer &middot; American state-prayer adaptation &middot; v0.2.7</footer>
+<footer class="footer">BCP 1662 / Daily Prayer &middot; American state-prayer adaptation &middot; v0.2.8</footer>
 </main>
 <script>
-/* Bundled unchanged: bcp1662-data.js */
+/* Bundled: bcp1662-data.js, with the documented 0.2.8 lectionary correction. */
 /* Imported from the supplied workbook and Word document. Do not silently amend source data.
- * Original cell text and source-row/paragraph provenance are retained.
- * See SOURCE-NOTES.md. */
+ * Authorized corrections retain the original value in sources.lectionary.correctionsApplied.
+ * All other source cells and prayer bodies are unchanged. See SOURCE-NOTES.md. */
 (function (root) {
   "use strict";
   const data = {
@@ -150,11 +151,21 @@ select:disabled{opacity:.8}
       "sha256": "aff5939ba9d1c9648a5669b4f4893562c3892cf07264f6b7453dc6dbda8323a9",
       "dailyRows": 366,
       "properRows": 90,
-      "correctionsApplied": [],
+      "correctionsApplied": [
+        {
+          "appointment": "trinity-23",
+          "slot": "mpFirst",
+          "sourceCell": "Calendar!B436",
+          "original": "Proverbs 9",
+          "corrected": "Proverbs 11",
+          "authority": "Project owner correction; checked against the original-1662 Sunday table",
+          "sourceUrl": "https://www.eskimo.com/~lhowell/bcp1662/info/1662_sun.html"
+        }
+      ],
       "conversionNotes": [
         "The storage year 2022 is discarded; only month and day are used.",
         "The literal 2/29 entry is preserved as 02-29.",
-        "Cell text, including nonbreaking spaces, is preserved in this data file.",
+        "Cell text, including nonbreaking spaces, is preserved except for documented correctionsApplied.",
         "Null cells remain null. Per-lesson fallback happens in the resolver, not here."
       ]
     },
@@ -3207,7 +3218,7 @@ select:disabled{opacity:.8}
       "sourceRow": 435
     },
     "trinity-23": {
-      "mpFirst": "Proverbs 9",
+      "mpFirst": "Proverbs 11",
       "mpSecond": null,
       "epFirst": "Proverbs 12",
       "epSecond": null,
@@ -6650,9 +6661,11 @@ function psalmDoxologies(html) {
 function lessonBlock(label,lesson,id) {
  if(!lesson)return heading(label)+note('No lesson is assigned in the available source. Check the calendar selection.');
  const link=readingLink(lesson.reference);
+ const correction=(D.sources.lectionary.correctionsApplied||[]).find(item=>item.sourceCell===lesson.sourceCell&&item.corrected===lesson.reference);
+ const correctionNote=correction?'<p class="source-correction">Original workbook: '+esc(correction.original)+'. Corrected to '+esc(correction.corrected)+' at the project owner\'s direction; checked against '+external(correction.sourceUrl,'the original-1662 Sunday table')+'.</p>':'';
  return '<section class="lesson" id="'+id+'">'+heading(label+' - '+lesson.reference)+rubric('Here beginneth the lesson appointed above.')+
  '<div class="passage" data-reference="'+esc(lesson.reference)+'">'+note('Loading the Authorized / KJV '+(link.apocrypha?'Apocrypha ':'')+'text...')+'</div>'+
- '<p class="source-link">'+external(link.url,link.label)+'</p><details class="provenance"><summary>Reading source</summary><p>'+esc(lesson.sourceFile)+' / '+esc(lesson.sourceCell)+' ('+esc(lesson.source)+').</p>'+(link.apocrypha?'<p>Inline text: '+external(link.textSource,'Authorized / KJV chapter source')+'. Sirach is Ecclesiasticus; Baruch 6 is the Epistle of Jeremy.</p>':'')+'</details>'+rubric('Here endeth the '+(label==='The First Lesson'?'First':'Second')+' Lesson.')+'</section>';
+ '<p class="source-link">'+external(link.url,link.label)+'</p><details class="provenance"><summary>Reading source</summary><p>'+esc(lesson.sourceFile)+' / '+esc(lesson.sourceCell)+' ('+esc(lesson.source)+').</p>'+correctionNote+(link.apocrypha?'<p>Inline text: '+external(link.textSource,'Authorized / KJV chapter source')+'. Sirach is Ecclesiasticus; Baruch 6 is the Epistle of Jeremy.</p>':'')+'</details>'+rubric('Here endeth the '+(label==='The First Lesson'?'First':'Second')+' Lesson.')+'</section>';
 }
 function collectHTML(plan) {
  return '<section id="collects">'+heading('The Collect of the Day')+plan.notes.map(note).join('')+plan.items.map((x,i)=>'<div class="collect" data-collect="'+esc(x.key)+'"><h4>'+esc(x.title)+(i?' (additional collect)':'')+'</h4>'+paras(x.text)+'</div>').join('')+'</section>';
@@ -6673,6 +6686,7 @@ function canticle(title,key,gloria=true){
  return '<section class="prayer" data-canticle="'+esc(key)+'">'+heading(title)+body+'</section>';
 }
 function litanyHTML(plan,closing='') {
+ const answer=text=>'<p class="response litany-answer">'+esc(text)+'</p>';
  let h='<section id="litany-service">'+heading('The Litany')+rubric('To be sung or said after Morning Prayer upon Sundays, Wednesdays, and Fridays.');
  for(const invocation of ['O God the Father, of heaven','O God the Son, Redeemer of the world','O God the Holy Ghost, proceeding from the Father and the Son','O holy, blessed, and glorious Trinity, three Persons and one God'])h+=pair(invocation+' : have mercy upon us miserable sinners.',invocation+' : have mercy upon us miserable sinners.');
  h+=pair('Remember not, Lord, our offences, nor the offences of our forefathers; neither take thou vengeance of our sins: spare us, good Lord, spare thy people, whom thou hast redeemed with thy most precious blood, and be not angry with us for ever.','Spare us, good Lord.');
@@ -6689,9 +6703,10 @@ function litanyHTML(plan,closing='') {
   'Lord, have mercy upon us.'
  ].map(text=>pair(text,text)).join('')+'</div>'+prayer("The Lord's Prayer",T.lords+' Amen.');
  h+=pair('O Lord, deal not with us after our sins.','Neither reward us after our iniquities.')+spoken('Let us pray.')+paras(T.litanyMercy);
- h+=paras('O Lord, arise, help us, and deliver us for thy Name\'s sake.');
+ h+=answer('O Lord, arise, help us, and deliver us for thy Name\'s sake.');
  h+=paras('O God, we have heard with our ears, and our fathers have declared unto us, the noble works that thou didst in their days, and in the old time before them.');
- h+=paras("O Lord, arise, help us, and deliver us for thine honour.")+paras(T.gloria);
+ h+=answer("O Lord, arise, help us, and deliver us for thine honour.");
+ h+=T.gloria.split('\n').map((line,index)=>index===1?answer(line):paras(line)).join('');
  for(const [a,b] of [['From our enemies defend us, O Christ.','Graciously look upon our afflictions.'],['Pitifully behold the sorrows of our hearts.','Mercifully forgive the sins of thy people.'],['Favourably with mercy hear our prayers.','O Son of David, have mercy upon us.'],['Both now and ever vouchsafe to hear us, O Christ.','Graciously hear us, O Christ; graciously hear us, O Lord Christ.'],['O Lord, let thy mercy be shewed upon us.','As we do put our trust in thee.']])h+=pair(a,b);
  return h+spoken('Let us pray.')+paras(T.litanyFinal)+closing+'</section>';
 }
@@ -6840,11 +6855,16 @@ function communionReading(kind,cp) {
  (part==='epistle'?spoken('Here endeth the Epistle.'): '')+
  '<details class="reading-source"><summary>Reading source: '+esc(row.title)+'</summary><p>'+external(row.source,'BCP 1662 transcription')+'. This reading is included in the page; opening this link is optional.</p></details></section>';
 }
+function niceneCreedHTML() {
+ const phrase='And was incarnate by the Holy Ghost of the Virgin Mary, And was made man,';
+ const body=paras(T.nicene).replace(esc(phrase),()=>'<em class="creed-emphasis">'+esc(phrase)+'</em>');
+ return '<section class="prayer" id="nicene-creed">'+heading('The Nicene Creed')+rubric('The people standing.')+body+'</section>';
+}
 function communionHTML(date,service,plan,cp,settings,manualExtras) {
  let h=rubric('The Priest standing at the north side of the Table shall say the Lord\'s Prayer, with the Collect following, the people kneeling.')+prayer("The Lord's Prayer",T.lords+' Amen.')+prayer('The Collect for Purity',T.purity)+heading('The Ten Commandments')+rubric('The Priest rehearses the Commandments; the people, still kneeling, make the responses.');
  h+=COMMANDMENTS.map((x,i)=>pair(x,i===9?'Lord, have mercy upon us, and write all these thy laws in our hearts, we beseech thee.':'Lord, have mercy upon us, and incline our hearts to keep this law.')).join('');
- h+=spoken('Let us pray.')+plan.regular.map(x=>prayer(x.title,x.text)).join('')+extraHTML(plan,manualExtras,service)+collectHTML(cp)+communionReading('The Epistle',cp)+communionReading('The Gospel',cp)+prayer('The Nicene Creed',T.nicene,'The people standing.')+heading('Notices and Sermon')+rubric('Here are declared the Holy-days and Fasting-days to be observed, and any appointed notices; then follows the Sermon or an authorized Homily.')+'<p class="source-link">'+external(BASE+'communion/index.html#:~:text=When%20the%20Minister%20giveth%20warning','Exhortations when giving notice of Communion')+'</p>';
- h+=offertorySentencesHTML(service,settings,date)+rubric('The alms and other devotions of the people are received and reverently placed upon the holy Table. When there is a Communion, the Priest places sufficient Bread and Wine upon the Table.')+prayer("For the Whole State of Christ's Church Militant Here in Earth",churchMilitant(P.presidentName(settings.presidentName),settings.alms),'Let us pray for the whole state of Christ\'s Church militant here in earth.');
+ h+=spoken('Let us pray.')+plan.regular.map(x=>prayer(x.title,x.text)).join('')+extraHTML(plan,manualExtras,service)+collectHTML(cp)+communionReading('The Epistle',cp)+communionReading('The Gospel',cp)+niceneCreedHTML()+heading('Notices and Sermon')+rubric('Here are declared the Holy-days and Fasting-days to be observed, and any appointed notices; then follows the Sermon or an authorized Homily.')+'<p class="source-link">'+external(BASE+'communion/index.html#:~:text=When%20the%20Minister%20giveth%20warning','Exhortations when giving notice of Communion')+'</p>';
+ h+=offertorySentencesHTML(service,settings,date)+rubric('The alms and other devotions of the people are received and reverently placed upon the holy Table. When there is a Communion, the Priest places sufficient Bread and Wine upon the Table.')+prayer("For the Whole State of Christ's Church Militant Here in Earth",'Let us pray for the whole state of Christ\'s Church militant here in earth.\n'+churchMilitant(P.presidentName(settings.presidentName),settings.alms));
  if(service==='ante-communion') {
    h+=concludingCollectsHTML(date,settings)+prayer('The Blessing',T.blessing,'The Priest (or Bishop, if present).');
  } else {
@@ -7113,7 +7133,7 @@ $('share').addEventListener('click',async()=>{
 $('checks').addEventListener('click',()=>{
  try{if(!B.tests)throw new Error('The bundled foundation tests did not load.');const result=B.tests.run();$('check-result').textContent=JSON.stringify(result,null,2);}catch(e){$('check-result').textContent=e.message;}
 });
-window.BCP1662App=Object.freeze({parsePassage,extractVerses,parsePsalterSource,sanitizePsalm,psalmDoxologies,properForDate,collectPlan,prefaceFor,officeHTML,communionHTML,collects:COLLECTS,openingSentences:OPENING_SENTENCES,normalizeSentenceSelection,openingSentencesHTML,communionReadings:COMMUNION_READINGS,communionReading,offertorySentences:OFFERTORY_SENTENCES,normalizeOffertorySelection,offertorySentencesHTML,render,commination:COMMINATION,comminationScheduled,comminationHTML,apocryphaBooks:APOCRYPHA_BOOKS,apocryphaChapterURL,validateApocryphaChapter,loadPassage,readingLink,getApocryphaChapter,blackLetterCalendar:BLACK_LETTER_CALENDAR,blackLetterForDate,festivalsOn,fastingVigils,officeCalendarContext,automaticOpeningSentences,selectedOpeningSentences,automaticMorningCanticle,selectedMorningCanticle,canticleHTML:canticle,selectedOffertory,selectedEndCollects,normalizeEndCollectSelection,concludingCollects:END_COLLECT_CHOICES,concludingCollectsHTML,dailyChoiceIndex,extraHTML,version:'0.2.7'});
+window.BCP1662App=Object.freeze({parsePassage,extractVerses,parsePsalterSource,sanitizePsalm,psalmDoxologies,properForDate,collectPlan,prefaceFor,officeHTML,communionHTML,collects:COLLECTS,openingSentences:OPENING_SENTENCES,normalizeSentenceSelection,openingSentencesHTML,communionReadings:COMMUNION_READINGS,communionReading,offertorySentences:OFFERTORY_SENTENCES,normalizeOffertorySelection,offertorySentencesHTML,render,commination:COMMINATION,comminationScheduled,comminationHTML,apocryphaBooks:APOCRYPHA_BOOKS,apocryphaChapterURL,validateApocryphaChapter,loadPassage,readingLink,getApocryphaChapter,blackLetterCalendar:BLACK_LETTER_CALENDAR,blackLetterForDate,festivalsOn,fastingVigils,officeCalendarContext,automaticOpeningSentences,selectedOpeningSentences,automaticMorningCanticle,selectedMorningCanticle,canticleHTML:canticle,selectedOffertory,selectedEndCollects,normalizeEndCollectSelection,concludingCollects:END_COLLECT_CHOICES,concludingCollectsHTML,dailyChoiceIndex,extraHTML,version:'0.2.8'});
 setupSentencePickers();setupOffertoryPickers();setupEndCollectPicker();refreshSettingsControls();render();
 
 }catch(error){var target=document.getElementById('service');if(target){target.textContent='The app could not start: '+error.message+' Confirm that the entire replacement index.html was copied.';target.setAttribute('role','alert');}console.error(error);}})();
